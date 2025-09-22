@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{F2A71F9B-5D33-465A-A702-920D77279786}") = "NGo.Common", "NGo.Common\NGo.Common.fsproj", "{50C20169-E4F6-42CF-8519-38E8780622B0}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "NGo.Frontend", "NGo.Frontend", "{49948433-A46F-486B-A288-44C48FCFDE27}"
+EndProject
+Project("{F2A71F9B-5D33-465A-A702-920D77279786}") = "App", "NGo.Frontend\src\App.fsproj", "{81D97D59-3F0C-455A-B523-039B86322CD7}"
+EndProject
+Project("{F2A71F9B-5D33-465A-A702-920D77279786}") = "NGo.UnitTests", "NGo.UnitTests\NGo.UnitTests.fsproj", "{DD591E87-B39E-48C8-888B-B44CD33802C9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{50C20169-E4F6-42CF-8519-38E8780622B0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{50C20169-E4F6-42CF-8519-38E8780622B0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{50C20169-E4F6-42CF-8519-38E8780622B0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{50C20169-E4F6-42CF-8519-38E8780622B0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{81D97D59-3F0C-455A-B523-039B86322CD7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81D97D59-3F0C-455A-B523-039B86322CD7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81D97D59-3F0C-455A-B523-039B86322CD7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81D97D59-3F0C-455A-B523-039B86322CD7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DD591E87-B39E-48C8-888B-B44CD33802C9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DD591E87-B39E-48C8-888B-B44CD33802C9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DD591E87-B39E-48C8-888B-B44CD33802C9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DD591E87-B39E-48C8-888B-B44CD33802C9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{81D97D59-3F0C-455A-B523-039B86322CD7} = {49948433-A46F-486B-A288-44C48FCFDE27}
+	EndGlobalSection
+EndGlobal

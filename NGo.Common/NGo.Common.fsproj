@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net8.0</TargetFramework>
+        <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <Compile Include="Point.fs" />
+        <Compile Include="Stone.fs" />
+        <Compile Include="Rules.fs" />
+        <Compile Include="TurnOrder.fs" />
+        <Compile Include="Board.fs" />
+        <Compile Include="MoveError.fs" />
+        <Compile Include="GameState.fs" />
+        <Compile Include="ViewState.fs" />
+        <Compile Include="Logic.fs" />
+    </ItemGroup>
+
+</Project>
